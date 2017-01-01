@@ -1,6 +1,6 @@
 Welcome to the fluke900link wiki!
 
-The Homepage for other information not stored here, as well as the 'clickonce' installable executable is located at..
+The Homepage for other information not stored here, as well as the 'clickonce' downloadable executable is located at..
 
 [http://apps.askey.org/fluke900/](http://apps.askey.org/fluke900/)
 
