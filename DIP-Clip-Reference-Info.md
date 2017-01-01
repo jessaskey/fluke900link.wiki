@@ -61,3 +61,4 @@ DIP CLIP Connections that are known. Values are ABCD.
 * HHHL = 18-Pin
 * HHHH = Undefined
 
+![DIP CLIP TOP](http://apps.askey.org/fluke900/images/dip_clip_24.jpg)
