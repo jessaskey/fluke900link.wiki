@@ -1,1 +1,3 @@
-this is a sidebar!
+**Project Homepage**
+
+http://apps.askey.org/fluke900/
