@@ -6,12 +6,12 @@ Baud rates up to 19200 are supported by the Fluke.
 Fluke 900 Serial Port Settings
 
 The suggested settings on the Fluke 900 are below:
-o	BAUD RATE: 19200
-o	STOP BITS: 1
-o	BITS/CHAR: 7
-o	PARITY: EVEN
-o	MODE: DCE CL
-o	TIMEOUT: None
+oBAUD RATE: 19200
+oSTOP BITS: 1
+oBITS/CHAR: 7
+oPARITY: EVEN
+oMODE: DCE CL
+oTIMEOUT: None
 
 PC Serial Port Settings
 
