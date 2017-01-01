@@ -1,5 +1,7 @@
 The DIP Clips that connect between the Interface Buffer and the UUT are documented in the Fluke 900 Technical Specification
-Dip Clips:
+
+**Dip Clips:**
+
 * Y900-8D Test Clip, 8 Pin DIP (0.3”)
 * Y900-14D Test Clip, 14 Pin DIP(0.3")
 * Y900-16D Test Clip, 16 Pin DIP (0.3")
@@ -7,7 +9,9 @@ Dip Clips:
 * Y900-24D Test Clip, 24 Pin DIP(0.3”)
 * Y900-24DW Test Clip, 24 Pin DIP (0.3")
 * Y900-28D Test Clip, 26 Pin DIP (0.6”)
-S.M.D Clips:
+
+**S.M.D Clips:**
+
 * Y900-8S Test Clip, 8 Pin S.O.I.C.(0.1”)
 * Y900-14S Test Clip, 14 Pin S.O.I.C.(0.1”)
 * Y900-16S Test Clip, 16Pin S.O.I.C.(0.1”)
