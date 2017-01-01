@@ -31,4 +31,33 @@ DIP clips are identified by configurations of 6 pins on the interface buffer… 
 
 2 4 6 8 ect                     BOTTOM
 
+The edge connector KEY is on PINS 29 & 30
+
+* Pin 33/34 – Ground (-)
+* Pin 35 – Select A
+* Pin 36 – Select B
+* Pin 37 – Select C
+* Pin 38 – Select D
+* Pin 39/40 - +5V Pullup (+)
+
+The jist is that each select line is either attached to GND or +5V and they don’t just read the digital level, but rather, they form a voltage through a resistor network (resistors are on the Interface Board (IB)) that then goes into an ADC and they can tell from that Analog value which DIP Clip (pin size) is attached. Seems a bit complicated, but whatever it seems to work.
+
+DIP CLIP Connections that are known. Values are ABCD.
+
+* LLLL = Undefined
+* LLLH = 20-Pin
+* LLHL = 8-Pin
+* LLHH = 24-Pin Wide
+* LHLL = Undefined
+* LHLH = 24-Pin
+* LHHL = 16-Pin
+* LHHH = Undefined
+* HLLL = Undefined
+* HLLH = 22-Pin
+* HLHL = 14-Pin
+* HLHH = Undefined
+* HHLL = Undefined
+* HHLH = 28-Pin Wide
+* HHHL = 18-Pin
+* HHHH = Undefined
 
